@@ -1,0 +1,8 @@
+issue_tag,keywords,category,self_serve,fix_step
+buffering,"buffering|buffer|keeps pausing|loading|spinning|lag|stall",playback,true,"Lower the video quality to Auto and reconnect to Wi-Fi. Heavy live traffic can cause buffering — the 5GHz band is more stable during big events."
+quality,"quality|blurry|pixelated|low res|grainy|resolution|sd not hd",playback,true,"Set quality to Auto/HD in the player settings. If your connection is busy, close other streaming apps to free up bandwidth."
+audio,"audio|sound|no sound|out of sync|lip sync|muted|commentary",playback,true,"Tap the audio icon to reselect your language track, then seek back 10 seconds. That re-syncs the commentary with the video."
+blackout,"black screen|blackout|blank|stream down|nothing loads|frozen|freeze|not working",playback,false,"We are seeing a playback outage on this stream and our engineers are already on it. Please keep the app open — it will resume automatically."
+login,"login|log in|sign in|password|can't access|cant access|locked out|authenticate",access,true,"Sign out and back in, then reload the stream. If it persists, reset your password from Account — your live pass stays active."
+geo,"geo|region|not available in|blocked|location|vpn|country",access,false,"This stream is geo-restricted for your region due to broadcast rights. Our team is confirming your eligibility now."
+billing,"charged|payment|billed|refund|double charge|price|invoice|ppv",billing,false,"We are checking the charge on your account for this event and will correct any error. No action needed from you right now."

@@ -1,0 +1,9 @@
+issue_keyword,fix_step
+slow,"Restart your router and run a speed test. Slow speeds at night are usually peak-time congestion, so try the 5GHz band for a faster connection."
+dropping,"Move your router to a central, open spot and update its firmware. Frequent drops often mean interference from nearby devices."
+no signal,"Turn airplane mode on and off, then restart your device. If there is still no signal, remove your SIM card and reinsert it firmly."
+router,"Unplug your router for 30 seconds and plug it back in. If it keeps restarting, it may be overheating, so keep it in a well-ventilated spot."
+outage,"We are checking your area for known outages. Restart your modem once. If service is not back within 30 minutes, it is likely a local outage we are already fixing."
+wifi,"Forget the network on your device and reconnect. Make sure you are on the 5GHz band for faster and more stable speeds."
+buffering,"Lower the streaming quality and connect using the 5GHz band. Buffering usually means the bandwidth is shared by too many devices at once."
+weak signal,"Reposition your router away from thick walls and metal objects. A Wi-Fi extender can help cover dead zones in larger homes."
